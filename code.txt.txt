@@ -1,0 +1,4 @@
+Class HelloWorld(
+
+   print("Hello World")
+)
